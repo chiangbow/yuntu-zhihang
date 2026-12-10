@@ -1,0 +1,16 @@
+#dhlayercontent * {
+	TEXT-ALIGN: left; FONT-FAMILY: verdana; FONT-SIZE: 12px
+}
+#dhlayercontent A {
+	LINE-HEIGHT: 18px; TEXT-INDENT: 4px; WIDTH: 100%; DISPLAY: block; HEIGHT: 18px; COLOR: #04d; CURSOR: hand; TEXT-DECORATION: none
+}
+#dhlayercontent A:hover {
+	BACKGROUND: highlight; COLOR: highlighttext
+}
+#dhlayercontent TD A {
+	COLOR: #04d; CURSOR: hand; TEXT-DECORATION: none
+}
+#dhlayercontent TD A:hover {
+	BACKGROUND: highlight; COLOR: highlighttext
+}
+a{text-decoration:none !important;}

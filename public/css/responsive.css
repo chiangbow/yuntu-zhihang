@@ -1,0 +1,92 @@
+/* ============================================================
+ * 前台窄屏自适应覆盖（不改动老站原版式结构，仅在小视口约束宽度）
+ * 桌面端（>=1000px）保持老站 975px 原版式；以下规则在窄屏生效。
+ * ============================================================ */
+
+/* 基础：禁止整页横向溢出，长文本/长链接可断行 */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+/* 所有图片：按比例缩放到容器内，装饰切片不溢出 */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 页脚两行：收紧行高与上下间距，避免全局 TD line-height:150% 撑出大留白 */
+.site-footer td {
+    line-height: 18px !important;
+    font-size: 12px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+/* 页面外层骨架定宽表（左导航+右正文布局）：保持声明宽度并水平居中，
+   不被全局 table max-width:100% 压缩导致贴左 */
+.intro-wrap {
+    width: 100%;
+    text-align: center;
+}
+table.intro-skeleton {
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* 老站嵌套表格：写死的 975/976/756/727/702/271/492/212 等固定宽，
+   在窄屏收缩到视口内；table-layout 保持默认以允许内容撑列时回退 */
+table {
+    max-width: 100%;
+}
+
+/* 单元格内不出现横向溢出 */
+td, th {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+/* 头部大标题/电话是 TopBack.gif 背景切片，保持原始尺寸，不做拉伸 */
+
+/* 导航栏：窄屏仅放开宽度，保留老站原有固定高度与背景切片，避免导航塌陷 */
+.nav_1, .nav_1 UL {
+    max-width: 100%;
+}
+.nav_1 LI {
+    min-width: 64px;
+}
+
+/* 内容富文本块（线路详情/公司介绍/资讯）内的老站表格不超宽 */
+.tourinfo, .tourinfo table,
+.news-body table,
+td.tourinfocontent table {
+    max-width: 100%;
+}
+
+/* 窄屏媒体查询：<1000px 时仅约束内容不溢出；
+   老站三栏骨架（左导航+右正文）保持固定宽并排，与线上原版一致，不压成单列堆叠。 */
+@media screen and (max-width: 999px) {
+
+    /* 内容富文本块内部的老站表格随容器收缩；骨架表格宽度保持原样 */
+    .tourinfo, .tourinfo table,
+    .news-body table,
+    td.tourinfocontent table,
+    td[style*="padding-top"] table {
+        max-width: 100%;
+    }
+
+    /* 首页社区大图（绝对定位切片）在窄屏改为静态，避免撑出横向滚动 */
+    .communtiyBox, .camera, .lvyouzhuli, .jiebantongxing,
+    .lvyoubaodian, .chihewanle, .jingcaitupian {
+        position: static;
+        width: auto !important;
+        height: auto !important;
+    }
+}

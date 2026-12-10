@@ -1,0 +1,51 @@
+# 云途智航旅行社管理系统 —— Apache/Linux 生产站点保护规则（2026-12-07 安全加固）
+# 注意：本文件仅 Apache 生效；Nginx 需配置等价规则。本机 php -S 开发服务器不读取本文件。
+Options -Indexes
+
+# 禁止访问应用源码、数据库、备份、脚本与配置目录
+RedirectMatch 403 ^/(app|data|scripts|database)(/.*)?$
+
+# 应急钥匙隐藏目录：禁止浏览器直访下载（PHP 本地读取不受影响）
+RedirectMatch 403 ^/\.emergency(/.*)?$
+
+# 版本控制 / 环境配置 / 本配置文件
+RedirectMatch 403 ^/\.git(/.*)?$
+RedirectMatch 403 ^/\.env$
+RedirectMatch 403 ^/\.htaccess$
+
+# 备份、源码、日志、配置、压缩包等敏感扩展名（兼容 index.php.bak_日期 这类中间带后缀的备份名）
+<FilesMatch "\.(db|sqlite|sqlite3|sql|md|log|ini|env|bak|old|orig|swp|swo|zip|tar|gz|rar|7z)([._-].*)?$">
+  Require all denied
+</FilesMatch>
+
+# 上传目录禁止脚本执行（双保险；子目录另有 .htaccess）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # 敏感目录/文件最前置拦截（[F] 直接 403，优先于前端控制器兜底；FCGI/mod_php 均生效）
+  RewriteRule ^(app|data|scripts|database)(/|$) - [F,L]
+  RewriteRule ^\.emergency(/|$) - [F,L]
+  RewriteRule ^\.git(/|$) - [F,L]
+  RewriteRule ^\.env$ - [F,L]
+  RewriteRule ^\.htaccess$ - [F,L]
+  RewriteRule ^uploads/.*\.(php|phtml|phar|php3|php4|php5|php7|cgi|pl|py|asp|aspx|jsp|sh|exe|bat|cmd)$ - [F,L]
+  RewriteRule ^uploadfiles/.*\.(php|phtml|phar|php3|php4|php5|php7|cgi|pl|py|asp|aspx|jsp|sh|exe|bat|cmd)$ - [F,L]
+  RewriteRule \.(db|sqlite|sqlite3|sql|md|log|ini|env|bak|old|orig|swp|swo|zip|tar|gz|rar|7z)([._-].*)?$ - [F,L]
+
+  # 前端控制器：前台干净 URL（/list /tour /news /page /custom /member /order /pay /book 等）
+  # 在 public/ 下无对应物理文件，统一转发到 index.php；真实存在的文件/目录（/admin/、静态资源、uploads 图片）不转发。
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/(app|data|scripts|database|\.emergency|\.git)(/|$)
+  RewriteRule ^ index.php [L]
+</IfModule>
+
+# 基础安全响应头（纯增量；CSP 与 HSTS 待 HTTPS 上线后启用，避免内联脚本 / HTTP 被拦）
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=()"
+</IfModule>
+
+# 默认入口
+DirectoryIndex index.php

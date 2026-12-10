@@ -1,0 +1,286 @@
+BODY {
+	MARGIN-TOP: 5px
+}
+BODY {
+	LINE-HEIGHT: 150%; COLOR: #004ea3; FONT-SIZE: 12px
+}
+TD {
+	LINE-HEIGHT: 150%; COLOR: #004ea3; FONT-SIZE: 12px
+}
+INPUT {
+	COLOR: #000000; FONT-SIZE: 12px
+}
+SELECT {
+	COLOR: #000000; FONT-SIZE: 12px
+}
+IMG {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px
+}
+A:hover {
+	TEXT-DECORATION: underline
+}
+A.h {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+A.huiwuxian12 {
+	COLOR: #545353; TEXT-DECORATION: none
+}
+.size12huigao {
+	TEXT-ALIGN: left; LINE-HEIGHT: 200%; COLOR: #545353; FONT-SIZE: 12px
+}
+.size12huigao A {
+	TEXT-ALIGN: left; LINE-HEIGHT: 200%; COLOR: #545353; FONT-SIZE: 12px; TEXT-DECORATION: none
+}
+.size12huigao A:hover {
+	TEXT-DECORATION: underline
+}
+.size12huihei {
+	COLOR: #545353
+}
+.size14huihei {
+	COLOR: #545353; FONT-SIZE: 16px; FONT-WEIGHT: bolder
+}
+.size12huicun {
+	COLOR: #545353; FONT-SIZE: 12px; FONT-WEIGHT: bolder
+}
+.size12hong {
+	COLOR: #ff6600
+}
+A.size12hong {
+	COLOR: #ff6600; TEXT-DECORATION: none
+}
+.size12huang {
+	COLOR: #f3c800
+}
+.size12lvse {
+	COLOR: #be970e; FONT-SIZE: 12px
+}
+.menu04 {
+	BACKGROUND-IMAGE: url(../images/shouye_04.gif); TEXT-ALIGN: center; WIDTH: 78px; FONT-SIZE: 14px; FONT-WEIGHT: bolder
+}
+.menu05 {
+	BACKGROUND-IMAGE: url(../images/shouye_05.gif); TEXT-ALIGN: center; WIDTH: 100px; FONT-SIZE: 14px; FONT-WEIGHT: bolder
+}
+.menublue {
+	BACKGROUND-IMAGE: url(../images/buttonBlue.gif); TEXT-ALIGN: center; WIDTH: 78px; FONT-SIZE: 14px; FONT-WEIGHT: bolder
+}
+.menublue2 {
+	BACKGROUND-IMAGE: url(../images/buttonBlue2.gif); TEXT-ALIGN: center; WIDTH: 100px; FONT-SIZE: 14px; FONT-WEIGHT: bolder
+}
+A.button {
+	COLOR: #000000; FONT-SIZE: 14px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+A.wbutton {
+	COLOR: #ffffff; FONT-SIZE: 14px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.size12hei {
+	COLOR: #000000
+}
+A.size12hei {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+.size12heicu {
+	COLOR: #000000; FONT-WEIGHT: bold
+}
+.size12lancu {
+	COLOR: #004da5; FONT-WEIGHT: bold
+}
+.orangeButton {
+	BACKGROUND-IMAGE: url(../images/indexnew_11.gif); TEXT-ALIGN: center; WIDTH: 80px; HEIGHT: 20px; COLOR: #ffffff; CURSOR: pointer; FONT-WEIGHT: bold
+}
+.dotLineTd {
+	BACKGROUND-IMAGE: url(../images/indexnew_16.gif); HEIGHT: 3px
+}
+.dotLineSpan {
+	BACKGROUND-IMAGE: url(../images/indexnew_16.gif); HEIGHT: 3px
+}
+.dotLineTd2 {
+	BACKGROUND-IMAGE: url(../images/indexnew_21.gif); HEIGHT: 3px
+}
+.newsList {
+	PADDING-BOTTOM: 2px; MARGIN: 5px 15px; CLEAR: both; OVERFLOW: hidden
+}
+.newsList A {
+	LINE-HEIGHT: 20px; DISPLAY: block; COLOR: #004da5; TEXT-DECORATION: none
+}
+.size14lancu {
+	LINE-HEIGHT: 150%; COLOR: #003c98; FONT-SIZE: 14px; FONT-WEIGHT: bolder; TEXT-DECORATION: none
+}
+A.size14lancu {
+	LINE-HEIGHT: 150%; COLOR: #003c98; FONT-SIZE: 14px; FONT-WEIGHT: bolder; TEXT-DECORATION: none
+}
+.size14heicu {
+	LINE-HEIGHT: 150%; COLOR: #000000; FONT-SIZE: 14px; FONT-WEIGHT: bolder; TEXT-DECORATION: none
+}
+.size14baicu {
+	LINE-HEIGHT: 150%; COLOR: #ffffff; FONT-SIZE: 13px; FONT-WEIGHT: bolder; TEXT-DECORATION: none
+}
+A.hei12xiawu {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+.hei12xiawu {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+A.hongxi12 {
+	COLOR: #f66518; TEXT-DECORATION: none
+}
+.hongxi12 {
+	COLOR: #f66518; TEXT-DECORATION: none
+}
+A.size13qianhong {
+	COLOR: #f66518; FONT-SIZE: 13px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.size13qianhong {
+	COLOR: #f66518; FONT-SIZE: 13px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.redWord {
+	COLOR: #ff0000
+}
+.gray12 {
+	COLOR: #636363; FONT-SIZE: 12px
+}
+.gray {
+	COLOR: #908d8d
+}
+.size16guanyuwomen {
+	LINE-HEIGHT: 30px; COLOR: #c8ab02; FONT-SIZE: 16px; FONT-WEIGHT: bold
+}
+A.hongxiahua12 {
+	COLOR: #f66518; FONT-SIZE: 12px
+}
+.size12heilogin {
+	COLOR: #000000; FONT-SIZE: 12px
+}
+.size14guanyuwomen {
+	COLOR: #000000; FONT-SIZE: 14px
+}
+.xinghaoyanse {
+	COLOR: #ff0000
+}
+A.h12hongbisai {
+	COLOR: #fc934d; FONT-SIZE: 12px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.size16heicu {
+	LINE-HEIGHT: 30px; COLOR: #000000; FONT-SIZE: 16px; FONT-WEIGHT: bold
+}
+.size12cu {
+	COLOR: #000000; FONT-SIZE: 12px; FONT-WEIGHT: bolder
+}
+.size12bai {
+	COLOR: #ffffff; FONT-SIZE: 12px
+}
+.size12shenhong {
+	COLOR: #bb0d00; FONT-SIZE: 12px
+}
+.size12nanmei {
+	LINE-HEIGHT: 18px; COLOR: #145403; FONT-SIZE: 12px
+}
+.size12xiangcun {
+	LINE-HEIGHT: 18px; COLOR: #624b28; FONT-SIZE: 12px
+}
+.size12wanzhuannanmei {
+	LINE-HEIGHT: 145%; COLOR: #bb0d00; FONT-SIZE: 12px
+}
+BODY {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+UL {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+OL {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+LI {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+P {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H1 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H2 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H3 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H4 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H5 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+H6 {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+FORM {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+FIELDSET {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+IMG {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+DIV {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+TD {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px; PADDING-TOP: 0px
+}
+#friendslinks {
+	BORDER-BOTTOM: #ccc 1px solid; POSITION: relative; TEXT-ALIGN: left; BORDER-LEFT: #ccc 1px solid; WIDTH: 976px; MARGIN-LEFT: auto; FONT-SIZE: 12px; OVERFLOW: hidden; BORDER-TOP: #ccc 1px solid; MARGIN-RIGHT: auto; BORDER-RIGHT: #ccc 1px solid
+}
+.gray UL LI A {
+	MARGIN-LEFT: 10px
+}
+.linknav {
+	LINE-HEIGHT: 28px; BACKGROUND-COLOR: #f5f5f5; HEIGHT: 28px
+}
+.linknav UL {
+	MARGIN-LEFT: 35px
+}
+.gray UL {
+	MARGIN-TOP: 5px; MARGIN-LEFT: 10px
+}
+.gray UL LI {
+	LIST-STYLE-TYPE: none; LIST-STYLE-IMAGE: none
+}
+.linknav UL LI {
+	TEXT-ALIGN: center; LIST-STYLE-TYPE: none; MARGIN: 0px 20px; WIDTH: 120px; DISPLAY: block; FLOAT: left; COLOR: #004ea3; CURSOR: pointer; FONT-WEIGHT: bold; LIST-STYLE-IMAGE: none
+}
+.gray A:link {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+.gray A:visited {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+.floatr A:link {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+.floatr A:visited {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+.gray A:active {
+	COLOR: #f30; TEXT-DECORATION: underline
+}
+.gray A:hover {
+	COLOR: #f30; TEXT-DECORATION: underline
+}
+.floatr A:active {
+	COLOR: #f30; TEXT-DECORATION: underline
+}
+.floatr A:hover {
+	COLOR: #f30; TEXT-DECORATION: underline
+}
+.linknav LI.hover {
+	BORDER-BOTTOM: #d6e6ff 1px solid; BORDER-LEFT: #a8c29f 1px solid; LINE-HEIGHT: 25px; MARGIN-TOP: 2px; WIDTH: 120px; BACKGROUND: #d6e6ff; HEIGHT: 23px; COLOR: #004ea3; BORDER-TOP: #a8c29f 1px solid; FONT-WEIGHT: bold; BORDER-RIGHT: #a8c29f 1px solid
+}
+.ctscontain {
+	MARGIN: 5px 0px; FONT-SIZE: 12px
+}
+#friendslinks1 {
+	BORDER-BOTTOM: #ccc 1px solid; POSITION: relative; TEXT-ALIGN: left; BORDER-LEFT: #ccc 1px solid; WIDTH: 976px; MARGIN-LEFT: auto; FONT-SIZE: 12px; OVERFLOW: hidden; BORDER-TOP: #ccc 1px solid; MARGIN-RIGHT: auto; BORDER-RIGHT: #ccc 1px solid
+}
+a{text-decoration:none !important;}

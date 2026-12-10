@@ -1,0 +1,65 @@
+# ============================================================
+# 云途智航旅行社管理系统 —— 版本控制忽略规则（脱敏 / 防泄露）
+# 说明：本文件仅在 git 仓库中生效；本机 php -S 运行不依赖它。
+# 开源 / 交付打包时，以下被忽略的本地数据、密钥、备份、上传文件
+# 均不得进入公开仓库或交付包，需另行清理或替换为占位素材。
+# ============================================================
+
+# ---- 数据库与安装锁（运行时业务库/WAL/安装锁严禁提交；开源演示种子库例外放行） ----
+data/*.db
+!data/vgrxgj4me9.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/*.sqlite
+data/*.sqlite3
+data/backups/
+data/contracts/
+data/sessions/
+data/install.lock
+
+# ---- 应急超管钥匙（Web 根内隐藏目录，明文钥匙，严禁提交） ----
+public/.emergency/
+
+# ---- 授权私钥与签发凭证（私钥仅保留在开发方本地，严禁交付/开源） ----
+*.pem
+*.key
+scripts/license_*.json
+
+# ---- 本地覆盖配置（数据库口令、密钥等，不入库；*.local.php 通配） ----
+*.local.php
+
+# ---- 用户上传素材（D:\web 为开源演示打包间：线路图/国旗/导航图/logo/
+#      二维码/favicon 等演示素材随仓库发布，故 public/uploads/ 整体入库，
+#      含 public/uploads/.htaccess 防护；正式部署后真实用户上传应在运行时
+#      目录管理，勿把证件/合同等隐私文件提交进公开仓库） ----
+# public/uploads/  （已放开：演示素材入库）
+public/uploadfiles/
+
+# ---- 日志、临时与备份文件 ----
+*.log
+*.bak
+*.bak_*
+*.old
+*.orig
+*.swp
+*.swo
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.sql
+# 例外：开源必需的建表 / 迁移脚本（不能被上面的 *.sql 误伤）
+!app/core/schema_mysql.sql
+!database/custom_inquiry.sql
+
+# ---- 环境变量真实密钥（.env.example 模板可正常入库，故只忽略精确 .env） ----
+.env
+
+# ---- 系统/编辑器杂项 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

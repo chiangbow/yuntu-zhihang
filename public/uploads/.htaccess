@@ -1,0 +1,16 @@
+# 上传目录：仅允许静态图片/文档，禁止脚本执行（2026-12-07 补强 php7/phar/py/jsp/bat）
+Options -Indexes
+
+# php_flag 仅 mod_php（Apache 模块方式）支持；FCGI/PHP-FPM（phpStudy 默认、多数虚拟主机）
+# 下无此指令，直接写会导致整个目录 .htaccess 解析失败（500/被前端控制器兜底），故用 IfModule 包裹。
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+  php_flag engine off
+</IfModule>
+
+# 双保险：无论 mod_php 还是 FCGI，直接拒绝上传目录下的脚本类文件（FCGI 下由 Apache 鉴权层拦截）
+<FilesMatch "\.(php|php3|php4|php5|php7|phtml|phar|asp|aspx|exe|sh|cgi|pl|py|jsp|jspx|bat|cmd|com|msi|vbs|js|htaccess)$">
+  Require all denied
+</FilesMatch>

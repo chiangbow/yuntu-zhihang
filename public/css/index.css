@@ -1,0 +1,127 @@
+A {
+	COLOR: #004da5; TEXT-DECORATION: none
+}
+.searchBoxHeaderTop {
+	BACKGROUND-IMAGE: url(../images/indexnew_01.gif); WIDTH: 287px; HEIGHT: 3px
+}
+.searchBoxHeader {
+	BORDER-BOTTOM: #ffffff 1px solid; WIDTH: 287px
+}
+.searchBoxHeaderLeft {
+	BACKGROUND-IMAGE: url(../images/indexnew_02.gif); WIDTH: 11px
+}
+.searchBoxHeaderRight {
+	BACKGROUND-IMAGE: url(../images/indexnew_05.gif); WIDTH: 28px
+}
+.normal {
+	BACKGROUND-IMAGE: url(../images/indexnew_04.gif); TEXT-ALIGN: center; WIDTH: 62px; COLOR: #545353; VERTICAL-ALIGN: middle; CURSOR: pointer; PADDING-TOP: 3px
+}
+.normal IMG {
+	DISPLAY: none
+}
+.selected {
+	BACKGROUND-IMAGE: url(../images/indexnew_03.gif); TEXT-ALIGN: center; WIDTH: 62px; COLOR: #000000; VERTICAL-ALIGN: middle; CURSOR: pointer; PADDING-TOP: 3px
+}
+.selected IMG {
+	DISPLAY: inline
+}
+.searchbox1 {
+	BACKGROUND-IMAGE: url(../images/indexnew_06.gif); TEXT-ALIGN: center; WIDTH: 287px; HEIGHT: 209px
+}
+.searchbox2 {
+	BACKGROUND-IMAGE: url(../images/indexnew_07.gif); TEXT-ALIGN: center; WIDTH: 287px; HEIGHT: 209px
+}
+.searchbox1 TABLE {
+	MARGIN: 5px auto 0px; WIDTH: 200px
+}
+.searchbox2 TABLE {
+	MARGIN: 5px auto 0px; WIDTH: 200px
+}
+.searchbox1 TD {
+	COLOR: #000000
+}
+.searchbox2 TD {
+	COLOR: #000000
+}
+.searchbox1 INPUT {
+	WIDTH: 108px
+}
+.searchbox2 INPUT {
+	WIDTH: 108px
+}
+.searchbox1 SELECT {
+	WIDTH: 114px
+}
+.searchbox2 SELECT {
+	WIDTH: 114px
+}
+.eDianTongBox {
+	MARGIN: 0px 8px; WIDTH: 150px; FLOAT: right; WORD-BREAK: keep-all
+}
+.eDianTongBox A {
+	COLOR: #000000
+}
+.adbigswf {
+	BORDER-BOTTOM: #bdbdbd 1px solid; TEXT-ALIGN: center; BORDER-LEFT: #bdbdbd 1px solid; PADDING-BOTTOM: 2px; PADDING-LEFT: 2px; PADDING-RIGHT: 2px; BORDER-TOP: #bdbdbd 1px solid; BORDER-RIGHT: #bdbdbd 1px solid; PADDING-TOP: 2px
+}
+.orangeTable {
+	BORDER-BOTTOM: #bf9110 1px solid; BORDER-LEFT: #bf9110 1px solid; BACKGROUND-COLOR: #fbe4a4; WIDTH: 208px; FLOAT: left; HEIGHT: 69px; BORDER-TOP: #bf9110 1px solid; BORDER-RIGHT: #bf9110 1px solid
+}
+.tourTd {
+	BORDER-BOTTOM: #cccccc 1px solid; BORDER-LEFT: #cccccc 1px solid; PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; PADDING-RIGHT: 5px; VERTICAL-ALIGN: top; BORDER-TOP: #cccccc 1px solid; BORDER-RIGHT: #cccccc 1px solid; PADDING-TOP: 5px; BOX-SIZING: border-box
+}
+.tourTitle {
+	BACKGROUND-IMAGE: url(../images/indexnew_14.gif); WIDTH: 364px; HEIGHT: 30px
+}
+.productTd {
+	BORDER-BOTTOM: #cccccc 1px solid; BORDER-LEFT: #cccccc 1px solid; WIDTH: 250px; VERTICAL-ALIGN: top; BORDER-TOP: #cccccc 1px solid; BORDER-RIGHT: #cccccc 1px solid
+}
+.productTitle {
+	BACKGROUND-IMAGE: url(../images/indexnew_19.gif); BORDER-BOTTOM: #cccccc 1px solid; WIDTH: 248px; HEIGHT: 34px
+}
+.smallColumn {
+	BORDER-BOTTOM: #bcd0e2 1px solid; BORDER-LEFT: #bcd0e2 1px solid; BACKGROUND-COLOR: #f0f7fe; BORDER-TOP: #bcd0e2 1px solid; BORDER-RIGHT: #cccccc 1px solid; TABLE-LAYOUT: fixed; WIDTH: 100%; BOX-SIZING: border-box
+}
+.smallColumn .titleLeft {
+	BACKGROUND-COLOR: #ffffff; PADDING-LEFT: 10px; WIDTH: 90px;
+}
+.smallColumn .titleRight {
+	BORDER-BOTTOM: #bcd0e2 1px solid; BORDER-LEFT: #bcd0e2 1px solid; width:150px; PADDING-RIGHT: 10px; VERTICAL-ALIGN: middle; BORDER-TOP: #bcd0e2 0px solid; BORDER-RIGHT: #bcd0e2 0px solid
+}
+.smallColumn TR { HEIGHT: 29px; }
+.smallColumn .titleLeft, .smallColumn .titleRight { HEIGHT: 29px; VERTICAL-ALIGN: middle; OVERFLOW: hidden; }
+.smallColumn .titleLeft A, .smallColumn .titleRight A { LINE-HEIGHT: 29px; }
+.communtiyBox {
+	BACKGROUND-IMAGE: url(../images/indexnew_27.jpg); POSITION: relative; MARGIN: 5px auto auto; WIDTH: 976px; HEIGHT: 343px
+}
+.communtiyBox .yaoyao {
+	WIDTH: 237px; FLOAT: right; HEIGHT: 134px
+}
+.camera {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 222px; HEIGHT: 80px; TOP: 150px; LEFT: 400px
+}
+.lvyouzhuli {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 180px; HEIGHT: 100px; TOP: 130px; LEFT: 750px
+}
+.jiebantongxing {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 300px; HEIGHT: 120px; TOP: 80px; LEFT: 180px
+}
+.lvyoubaodian {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 300px; HEIGHT: 120px; TOP: 200px; LEFT: 100px
+}
+.chihewanle {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 300px; HEIGHT: 120px; TOP: 50px; LEFT: 475px
+}
+.jingcaitupian {
+	Z-INDEX: 1; POSITION: absolute; WIDTH: 500px; HEIGHT: 100px; TOP: 230px; LEFT: 300px
+}
+.jingcaitupian DIV {
+	TEXT-ALIGN: center; MARGIN: 5px; WIDTH: 102px; FLOAT: left
+}
+.jingcaitupian A IMG {
+	BORDER-BOTTOM: #2498d2 1px solid; BORDER-LEFT: #2498d2 1px solid; BORDER-TOP: #2498d2 1px solid; BORDER-RIGHT: #2498d2 1px solid
+}
+.jingcaitupian A {
+	COLOR: #000000; TEXT-DECORATION: none
+}
+a{text-decoration:none !important;}

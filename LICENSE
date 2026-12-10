@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 ChiangBow
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+许可适用范围说明（重要）
+================================================================================
+
+1. 本 LICENSE（MIT License）适用于本仓库中的全部源代码与程序文件，包括但不限于
+   app/、public/、scripts/、database/ 目录下的 PHP、JavaScript、CSS、SQL 等代码文件。
+
+2. 本仓库中的文档、说明书、README 及其他文字说明材料，采用
+   Creative Commons Attribution 4.0 International（CC BY 4.0）许可证，
+   详见仓库内的 docs/LICENSE-DOCS 或 README 中的说明；随附图片素材的
+   许可与来源另见 THIRD_PARTY_NOTICES.md（第三方图片不适用本 MIT 许可）。
+
+3. 本系统内置或随附的第三方开源组件（如 jQuery、KinSlideshow 等）以及
+   通过 Pixabay 等第三方服务获取的图片素材，其著作权与许可归原权利人所有，
+   不适用本 MIT 许可，具体清单与许可见 THIRD_PARTY_NOTICES.md。
+
+4. 本软件按“现状”提供，作者不对任何直接或间接损失承担责任；
+   详见上文 MIT 免责条款及 README 中的免责声明。
