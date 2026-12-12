@@ -10,6 +10,28 @@
 
 ---
 
+## 界面预览
+
+> 以下截图取自随包演示数据，本地按第三节 3 步启动即可复现；点击图片可查看完整长图（`docs/screenshots/`）。
+
+| 前台首页 | 国内线路列表（筛选 + 分页） |
+| :---: | :---: |
+| [<img src="docs/screenshots/01-home.jpg" width="400" alt="前台首页">](docs/screenshots/01-home.jpg) | [<img src="docs/screenshots/02-tour-list.jpg" width="400" alt="线路列表">](docs/screenshots/02-tour-list.jpg) |
+
+| 线路详情（日历价 + 一键预订） | 定制旅游咨询（前台表单） |
+| :---: | :---: |
+| [<img src="docs/screenshots/03-tour-detail.jpg" width="400" alt="线路详情">](docs/screenshots/03-tour-detail.jpg) | [<img src="docs/screenshots/04-custom-inquiry.jpg" width="400" alt="定制咨询">](docs/screenshots/04-custom-inquiry.jpg) |
+
+| 后台 · 线路管理（栏目筛选、置顶推荐、批量移动） | 后台 · 图片 / 轮播管理（含 Pixabay 选图） |
+| :---: | :---: |
+| [<img src="docs/screenshots/05-admin-tours.jpg" width="400" alt="后台线路管理">](docs/screenshots/05-admin-tours.jpg) | [<img src="docs/screenshots/06-admin-banners.jpg" width="400" alt="后台轮播管理">](docs/screenshots/06-admin-banners.jpg) |
+
+| 后台 · 站点设置（品牌、主题色、联系方式、Logo 与二维码） |  |
+| :---: | :---: |
+| [<img src="docs/screenshots/07-admin-settings.jpg" width="400" alt="后台站点设置">](docs/screenshots/07-admin-settings.jpg) | 前台主题色支持商务蓝 / 清新绿 / 金黄 / 中国红 / 沉稳黑 / 典雅紫与整站黑白模式，保存后立即生效 |
+
+---
+
 ## 一、功能概览
 
 **前台（游客 / 会员）**
